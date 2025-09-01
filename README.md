@@ -1,4 +1,5 @@
-# Hi, I'm Chiranth 🙋🏻
+# Hi, I'm Chiranth 🙋🏻 
+<img src="https://komarev.com/ghpvc/?username=hbc1729" alt="">
 
 I like to do frontend stuff and design.
 
